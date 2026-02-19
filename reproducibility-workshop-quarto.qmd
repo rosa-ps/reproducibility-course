@@ -7,3 +7,5 @@ editor: visual
 Here's a picture of a sloth at the zoo yesterday:
 
 ![](images/IMG_5180-01.jpeg)
+
+Sloths are super cool!
