@@ -1,3 +1,6 @@
+# Add massive data file
+massive_data_file.R
+
 # History files
 .Rhistory
 .Rapp.history
